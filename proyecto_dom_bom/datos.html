@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>DOM vs BOM en JavaScript</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <h1>DOM vs BOM en JavaScript</h1>
+
+    <p>
+        En esta actividad se investiga la diferencia entre el DOM (Document Object Model)
+        y el BOM (Browser Object Model) en JavaScript. Ambos permiten interactuar con
+        diferentes partes de una página web y del navegador.
+    </p>
+
+    <button id="btnMostrar">Mostrar Lista</button>
+
+    <h2>Cuadro comparativo: DOM vs BOM</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th>DOM</th>
+                <th>BOM</th>
+            </tr>
+        </thead>
+
+        <tbody>
+
+            <tr>
+                <td>
+                    <strong>Definición:</strong><br>
+                    El DOM es una representación estructurada del documento HTML que
+                    permite acceder y modificar elementos de la página.
+                </td>
+
+                <td>
+                    <strong>Definición:</strong><br>
+                    El BOM es un conjunto de objetos que permite interactuar con el navegador.
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    <strong>Qué controla:</strong><br>
+                    Controla el contenido y estructura de la página web.
+                </td>
+
+                <td>
+                    <strong>Qué controla:</strong><br>
+                    Controla elementos del navegador como ventanas, historial y ubicación.
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    <strong>Objetos principales:</strong><br>
+                    document, element, node
+                </td>
+
+                <td>
+                    <strong>Objetos principales:</strong><br>
+                    window, location, history, navigator
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    <strong>Ejemplo 1:</strong><br>
+                    document.getElementById("titulo")
+                </td>
+
+                <td>
+                    <strong>Ejemplo 1:</strong><br>
+                    window.alert("Hola")
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    <strong>Ejemplo 2:</strong><br>
+                    document.createElement("p")
+                </td>
+
+                <td>
+                    <strong>Ejemplo 2:</strong><br>
+                    window.location.href
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    <strong>Diferencia clave:</strong><br>
+                    Permite manipular el contenido del documento HTML.
+                </td>
+
+                <td>
+                    <strong>Diferencia clave:</strong><br>
+                    Permite interactuar con funciones del navegador.
+                </td>
+            </tr>
+
+        </tbody>
+    </table>
+
+    <h2>Lista de ciudades</h2>
+
+    <ul id="listaCiudades"></ul>
+
+<script src="script.js"></script>
+
+</body>
+</html>
